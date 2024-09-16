@@ -7,3 +7,10 @@ to define the URL for the database connection. The URL is fetched from the envir
 DATABASE_URL, and if not found, it falls back to the default value:
 "postgres://postgres:postgres@localhost:5432/users?sslmode=disable".
 
+## ServerConfig
+
+ - `PORT` (**required**, default: `51051`) - Port represents the port number on which the server is listening.
+It is an unsigned integer of 8 bits (uint8).
+The value of the port can be set using the environment variable PORT.
+If the environment variable is not set, the default value is 51051.
+
